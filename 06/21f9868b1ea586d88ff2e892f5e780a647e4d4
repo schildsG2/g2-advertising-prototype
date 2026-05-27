@@ -1,0 +1,24 @@
+src/styles/elevate.css
+  s_7dd02e9e924946::t_de7caaa6ffe496 6461
+src/components/Layout.jsx
+  s_7dd02e9e924946::t_3947b735c1c2f1 19
+  s_7dd02e9e924946::t_160d4bf3d6ed24 4-5
+  s_7dd02e9e924946::t_3ac8acf08e29c9 22
+  s_7dd02e9e924946::t_ed98a16cfe29b6 263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "0621f9868b1ea586d88ff2e892f5e780a647e4d4",
+  "prompts": {},
+  "sessions": {
+    "s_7dd02e9e924946": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_19554db45ffeHQuqqU20pxHmml",
+        "model": "unknown"
+      },
+      "human_author": "Sam Childs <schilds@g2.com>"
+    }
+  }
+}
