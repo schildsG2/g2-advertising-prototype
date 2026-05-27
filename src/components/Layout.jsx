@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { Outlet, NavLink } from 'react-router-dom';
 import '../styles/vendor-shell.css';
+import myg2Logo from '../assets/logos/myg2-logo-white.svg';
+import productLogo from '../assets/logos/example-product-logo.svg';
 
 export default function Layout() {
   const [collapsed, setCollapsed] = useState(false);
@@ -14,10 +16,10 @@ export default function Layout() {
           <div className="vendor-shell__logo-row">
             <div className="vendor-shell__logo-group">
               <a href="#" className="vendor-shell__logo-collapsed" aria-label="myG2 home">
-                <img src="/src/assets/logos/myg2-logo-white.svg" alt="G2" />
+                <img src={myg2Logo} alt="G2" />
               </a>
               <a href="#" className="vendor-shell__logo-expanded" aria-label="myG2 home">
-                <img src="/src/assets/logos/myg2-logo-white.svg" alt="myG2" />
+                <img src={myg2Logo} alt="myG2" />
               </a>
             </div>
 
@@ -258,7 +260,7 @@ export default function Layout() {
             <div className="vendor-shell__product-switcher">
               <button className="vendor-shell__product-switcher-btn" type="button" aria-haspopup="true" aria-expanded="false">
                 <span className="vendor-shell__product-mark" aria-hidden="true">
-                  <img src="/src/assets/logos/example-product-logo.svg" alt="" width="24" height="24" />
+                  <img src={productLogo} alt="" width="24" height="24" />
                 </span>
                 <span className="vendor-shell__product-name">Acme Inc.</span>
                 <span className="vendor-shell__product-caret" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M7 10l5 5 5-5z"/></svg></span>
